@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/whileAI/eyeye-client/master/imgs/logo.png" alt="EyEye Client logo" width="128">
+  <img src="imgs/logo.png" alt="EyEye Client logo" width="128">
 </p>
 
 <h1 align="center">EyEye Client</h1>
