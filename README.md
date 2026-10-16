@@ -62,7 +62,7 @@ Pull requests and issues are welcome. Keep changes focused, follow the existing 
 
 ## Credits
 
-- [whileAI](https://github.com/whileAI) — development and design
+- [whileAI](https://git.whiledo.xyz/whileAI) — development and design
 - [vexarofc](https://github.com/vexarofc) — created ideas and helped bring them to life
 - [ChatGPT / OpenAI](https://github.com/openai) — coding assistance and ideas
 - [Meteor Client contributors](https://github.com/MeteorDevelopment/meteor-client/graphs/contributors) — original project
